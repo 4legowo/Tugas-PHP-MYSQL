@@ -1,0 +1,27 @@
+INSERT INTO lapangan(
+	nama_lapangan, 
+    lokasi,
+    harga_per_jam
+) VALUES (
+	'Lapangan 1', 
+    'Gedung A',
+    20000
+)
+
+INSERT INTO users(
+    nama_lengkap,
+    no_hp,
+    email
+)VALUES (
+	'Agus',
+    '081123456001',
+    'agus@gmail.com'
+)
+
+INSERT INTO `bookings` (`id`, `tanggal_booking`, `jam_mulai`, `durasi`, `total_harga`, `status_pembayaran`, `lapangan_id`, `user_id`) VALUES (NULL, '2025-11-03', '11:29:26', '2', '80000', 'Lunas', '2', '1');
+
+SELECT * FROM `bookings` WHERE lapangan_id = 2;
+
+SELECT * FROM `bookings` ORDER BY jam_mulai DESC;
+
+SELECT COUNT(*) FROM bookings;
